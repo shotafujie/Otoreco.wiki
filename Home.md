@@ -45,9 +45,9 @@ Web Speech APIによる即座の音声認識（日本語対応）
 
 ## 📚 ドキュメント
 
-- [[⚙️ 技術仕様](https://github.com/shotafujie/Otoreco/wiki/%E2%9A%99%E6%8A%80%E8%A1%93%E4%BB%95%E6%A7%98)](技術仕様) - API仕様と実装詳細
-- [[📝 開発メモ](https://github.com/shotafujie/Otoreco/wiki/%F0%9F%93%9D%E9%96%8B%E7%99%BA%E3%83%A1%E3%83%A2)](開発メモ) - 開発プロセスと工夫点
-- [[🔮 今後の改善案]()](今後の改善案) - 機能拡張のアイデア
+- [[⚙️技術仕様](https://github.com/shotafujie/Otoreco/wiki/%E2%9A%99%E6%8A%80%E8%A1%93%E4%BB%95%E6%A7%98)](技術仕様) - API仕様と実装詳細
+- [[📝開発メモ](https://github.com/shotafujie/Otoreco/wiki/%F0%9F%93%9D%E9%96%8B%E7%99%BA%E3%83%A1%E3%83%A2)](開発メモ) - 開発プロセスと工夫点
+- [[🔮今後の改善案]()](今後の改善案) - 機能拡張のアイデア
 
 ## 🎯 特徴的なアプローチ
 
