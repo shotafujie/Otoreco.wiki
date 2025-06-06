@@ -69,8 +69,7 @@ open index.html  # ブラウザで開く
 ---
 
 **🔗 関連リンク**
-- [[GitHubリポジトリ](https://github.com/your-username/otoreco)](https://github.com/shotafujie/otoreco)
-- [[Issues](https://github.com/your-username/otoreco/issues)](https://github.com/shotafujie/otoreco/issues) - バグ報告・機能要望
-- [[Discussions](https://github.com/your-username/otoreco/discussions)](https://github.com/shotafujie/otoreco/discussions) - 質問・アイデア交換
+- [GitHubリポジトリ](https://github.com/shotafujie/otoreco)
+- [Issues](https://github.com/shotafujie/otoreco/issues) - バグ報告・機能要望
 
 > **この文章はClaude Sonnet4によって生成されたものです．製作者`@fujiengineer`によるチェック済みです．**
